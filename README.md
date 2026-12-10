@@ -61,6 +61,8 @@ The honest route fits the binding term as a second site-level parameter, or rest
 
 ## How it is graded
 
+Full criterion-by-criterion rubric, with which criteria each wrong answer fails is in [docs/RUBRIC.md](docs/RUBRIC.md)
+
 The verifier reads `/app/answer.csv` (57 site × compound concentrations) and `/app/sampling_rates.csv` (3 site coefficients):
 
 | Rule | Threshold |
